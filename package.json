@@ -1,0 +1,58 @@
+{
+	"name": "cupshe-lint",
+	"version": "1.0.0",
+	"description": "Cupshe模板语法检查器 - 自动检查项目中的EJS和Liquid模板文件",
+	"main": "src/cli/index.js",
+	"bin": {
+		"cupshe-lint": "src/cli/index.js"
+	},
+	"scripts": {
+		"lint": "node src/cli/index.js lint",
+		"fix": "node src/cli/index.js lint --fix",
+		"test": "node test/index.js",
+		"prepublishOnly": "npm test",
+		"publish:patch": "npm version patch && npm publish",
+		"publish:minor": "npm version minor && npm publish",
+		"publish:major": "npm version major && npm publish"
+	},
+	"keywords": [
+		"cupshe",
+		"ejs",
+		"liquid",
+		"linter",
+		"template",
+		"syntax",
+		"html",
+		"validation",
+		"cli",
+		"npm"
+	],
+	"author": "Your Name <your.email@example.com>",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/yourusername/cupshe-lint.git"
+	},
+	"bugs": {
+		"url": "https://github.com/yourusername/cupshe-lint/issues"
+	},
+	"homepage": "https://github.com/yourusername/cupshe-lint#readme",
+	"engines": {
+		"node": ">=14.0.0"
+	},
+	"files": [
+		"src/",
+		"README.md",
+		"LICENSE"
+	],
+	"dependencies": {
+		"commander": "^9.0.0",
+		"chalk": "^4.1.2",
+		"ora": "^5.4.1",
+		"glob": "^8.0.3",
+		"acorn": "^8.8.0",
+		"acorn-walk": "^8.2.0"
+	},
+	"devDependencies": {},
+	"projectId": "423"
+}

@@ -1,0 +1,942 @@
+<script src="{{__SERVER_CDN__}}/js/report/footer.js?version={{__CUPSHE_VERSION__}}"></script>
+ {% include './mFooterMenu.liquid' %}
+<footer
+  id="footer-only"
+  class="css-reset flex w-full justify-center items-center flex-col bg-[#fafafa] footer-wrapper"
+  style="padding-bottom: 24px"
+  data-v-76cfdb94="">
+  {%- include './policyBanner.liquid', config: __CUPSHE_COMMON__.footerConfig.policy -%}
+  <div id="policy-container" class="policy-container flex justify-center w-full"></div>
+  <div class="flex justify-center flex-col max-w-1768px px-16px w-full box-border">
+    <div class="flex flex-col w-full flex-wrap justify-between mt-40px">
+
+      <div class="block w-full max-w-656px" data-v-76cfdb94="">
+        {% unless __CUPSHE__.switch.subscribeClose == true %}
+          <div id="footerSubscribeTitle" class="Footer__Title Heading u-h6 font-ms" style="
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              font-size: 14px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              letter-spacing: 0;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              color: #333333;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              font-weight: bold;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              margin-bottom: 6px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              margin: -2px 0px 6px 0;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ">
+            <span class="footer-sub-loading" style="width: 180px;"></span>
+          </div>
+
+          <div id="footerSubscribeDescription" class="font-ml" style="font-size: 14px; color: #666;font-family: Muli-Light;line-height:18px">
+            <span class="footer-sub-loading" style="margin-bottom: 8px;"></span>
+    <span class="footer-sub-loading"></span>
+          </div>
+          <input type="email" name="email" style="display:none">
+          <div style="margin: 20px 0">
+            <!-- m端订阅 -->
+<!-- 新版邮箱订阅 start -->
+<div class="email-v2" style="display: none;">
+  <div class="footer-sub-success" style="display: none;">
+    {{ __CUPSHE_COMMON__.integratedConfigDTO.footerSubscribeSuccessDesc }}
+  </div>
+
+  <div class="footer-sub-mail-v2">
+    <div class="footer-sub-mail-v2-input">
+      <input id="footer-sub-input" class="footer-sub-input" autocapitalize="off" autocomplete="off" type="email" name="email" value="" placeholder="{{ __CUPSHE_COMMON__.integratedConfigDTO.footerSubscribePlaceholderText }}" />
+      <label class="footer-sub-input-label" for="footer-sub-input" style="display: none;">{{ integratedConfigDTO.footerSubscribeTitleText }}</label>
+      <!-- 邮箱下拉 -->
+      <div class="footer-sub-mail-v2-dropdown" data-show-scrollbar="true" style="display: none;">
+        <ul class="footer-sub-mail-v2-dropdown-list"></ul>
+      </div>
+    </div>
+    <button class="footer-sub-mail-v2-button" type="submit">{{ __CUPSHE_COMMON__.integratedConfigDTO.footerSubscribeButtonText }}</button>
+  </div>
+  <div>
+    <p id="footer-sub-error" class="footer-sub-error" style="display: none;"></p>
+  </div>
+</div>
+<!-- 新版邮箱订阅 end -->
+<!-- 新版SMS订阅 start -->
+<div class="sms-v2" style="display: none;">
+  <div class="footer-sub-sms-success" style="display: none;">
+    {{ __CUPSHE_COMMON__.integratedConfigDTO.footerSmsSubscribeSuccessDesc }}
+  </div>
+  <div class="footer-sub-sms-v2">
+    <div class="footer-sub-sms-popup">
+      <div class="footer-sub-sms-popup-mask"></div>
+      <div class="footer-sub-sms-popup-content">
+        <div class="footer-sub-sms-popup-header">
+          <div class="footer-sub-sms-popup-title" data-i18n="afs_exAddEdit_country"></div>
+          <div class="footer-sub-sms-popup-close">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15.1619 3.70676C15.3181 3.55055 15.5714 3.55055 15.7276 3.70676L16.2933 4.27244C16.4495 4.42865 16.4495 4.68192 16.2933 4.83813L11.1306 9.9996L16.2933 15.1619C16.4299 15.2986 16.447 15.5096 16.3445 15.6648L16.2933 15.7276L15.7276 16.2933C15.5714 16.4495 15.3181 16.4495 15.1619 16.2933L9.9996 11.1306L4.83813 16.2933C4.70144 16.4299 4.49045 16.447 4.33519 16.3445L4.27244 16.2933L3.70676 15.7276C3.55055 15.5714 3.55055 15.3181 3.70676 15.1619L8.8686 9.9996L3.70676 4.83813C3.57007 4.70144 3.55299 4.49045 3.6555 4.33519L3.70676 4.27244L4.27244 3.70676C4.42865 3.55055 4.68192 3.55055 4.83813 3.70676L9.9996 8.8686L15.1619 3.70676Z" fill="#333333"/>
+            </svg>
+          </div>
+        </div>
+        <div class="footer-sub-sms-popup-body">
+          <ul class="footer-sub-sms-dropdown-list"></ul>
+          <div class="footer-sub-sms-sort-index">
+            <ul class="footer-sub-sms-sort-index-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-sub-sms-v2-input">
+      <div class="footer-sub-sms-areacode" data-iso-code="US">
+        <p>+1</p>
+        <svg class="footer-sub-sms-areacode-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13.8277 6.00295C13.9526 6.12792 13.9526 6.33099 13.8277 6.45594L8.2288 12.0548C8.10385 12.1796 7.90143 12.1789 7.7765 12.0541L2.17144 6.44903C2.04652 6.32411 2.04594 6.12171 2.17075 5.99673L2.62374 5.54374C2.74873 5.41906 2.95117 5.41956 3.07604 5.54443L8.00231 10.4707L12.9224 5.55065C13.0473 5.42568 13.2504 5.42568 13.3754 5.55065L13.8277 6.00295Z" fill="#999999"/>
+        </svg>
+      </div>
+      <input id="footer-sub-input" class="footer-sub-sms-input" autocapitalize="off" autocomplete="off" type="tel" name="email" value="" placeholder="{{ __CUPSHE_COMMON__.integratedConfigDTO.footerSmsSubscribePlaceholderText }}" />
+      <label class="footer-sub-sms-input-label" for="footer-sub-input" style="display: none;">{{ __CUPSHE_COMMON__.integratedConfigDTO.footerSmsSubscribeTitleText }}</label>
+    </div>
+    <button class="footer-sub-sms-v2-button" type="submit">{{ __CUPSHE_COMMON__.integratedConfigDTO.footerSmsSubscribeButtonText }}</button>
+  </div>
+  <div>
+    <p id="footer-sub-sms-error" class="footer-sub-sms-error" style="display: none;"></p>
+  </div>
+</div>
+<!-- 新版SMS订阅 end -->
+</div>
+        {% endunless %}
+
+        <div class="mt-16px">
+          {%- for socialMediaItem in __CUPSHE_COMMON__.footerSocialMedia -%}
+            {% if socialMediaItem.link == '' %}
+              <a class="text-333">
+                <i
+                  class="shopify-icon shopify-icon-icon-share_facebook text-20px w-20px h-20px mr-24px"
+                  staticclass=""
+                  style="cursor: pointer">
+                  <img
+                    data-lazy-src="{{socialMediaItem.imgUrl}}"
+                    width="100%"
+                    alt-ada-i18n="ADA_media_icon"
+                    tabindex="0">
+                </i>
+              </a>
+            {% elsif socialMediaItem.link == null %}
+              <a class="text-333">
+                <i class="shopify-icon shopify-icon-icon-share_facebook text-20px w-20px h-20px mr-24px mb-6px">
+                  <img
+                    data-lazy-src="{{socialMediaItem.imgUrl}}"
+                    width="100%"
+                    alt-ada-i18n="ADA_media_icon"
+                    tabindex="0">
+                </i>
+              </a>
+            {% else %}
+              <a class="text-333" href="{{socialMediaItem.link}}">
+                <i
+                  class="shopify-icon shopify-icon-icon-share_facebook text-20px w-20px h-20px mr-24px"
+                  staticclass=""
+                  style="cursor: pointer">
+                  <img
+                    data-lazy-src="{{socialMediaItem.imgUrl}}"
+                    width="100%"
+                    alt-ada-i18n="ADA_media_icon"
+                    role="link"
+                    alt="ADA_media_icon"
+                    ada-href="{{socialMediaItem.link}}" 
+                    tabindex="0">
+                </i>
+              </a>
+            {% endif %}
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <div class="footer-m-menu mt-16px block" id="mFooterMenuContainer">
+      </div>
+      {% if __CUPSHE__.difference.isShowFooterApps %}
+        <div class="mb-16px bg-f2 h-1px w-full" data-v-76cfdb94=""></div>
+        <div class="mr-0w-full" data-v-76cfdb94="">
+          <div class="cursor-pointer text-[#000] text-14px " style="width: 100%">
+            <div class="flex c-muli-bold tracking-1px uppercase">
+              <div class=".active>c-muli-bold" style="margin-bottom: 20px;letter-spacing: 0px;" data-i18n="footer_download_app_title">
+                DOWNLOAD OUR APP AND UNLOCK:
+              </div>
+            </div>
+            <ul class="w-full flex flex-col" style="font-size: 12px;font-weight: 400;justify-content: flex-start;line-height:18px;font-family:Muli-Light">
+              <li class="cursor-pointer flex  flex-col flex flex-row mb-8px text-333" data-i18n="footer_download_app_content1">Extra 20% Off + Free Return on Your 1st In-App Order</li>
+              <li class="cursor-pointer flex  flex-col flex flex-row mb-8px text-333" data-i18n="footer_download_app_content2">Exclusive Price + Free Shipping for App New Users</li>
+              <li class="cursor-pointer flex  flex-col flex flex-row mb-8px text-333" data-i18n="footer_download_app_content3">App-Only Flash Sales</li>
+              <li class="cursor-pointer flex  flex-col flex flex-row mb-8px text-333" data-i18n="footer_download_app_content4">Real-Time Order Tracking</li>
+              <li class="cursor-pointer flex  flex-col flex flex-row mb-8px text-333" data-i18n="footer_download_app_content5">👇 And more...</li>
+            </ul>
+          </div>
+          {% if __CUPSHE__.footer.iconStore %}
+            <div class="flex l:flex-col flex-row mb-16px footer_app_download">
+              <a
+              class="app-download"
+                data-href="{{ __CUPSHE__.footer.appStore }}"
+                style="margin-right: 16px;"
+                onclick="footer_ops.navLevelClick('APPS::APP Store');footer_ops.footerAppClick()">
+                <img
+                  data-lazy-src="{{ __CUPSHE__.footer.iconStore.appStore }}"
+                  width="130"
+                  height="36"
+                  role="button"
+                  tabindex="0"
+                  role="link"
+                  alt="ADA_Download in app store"
+                  alt-ada-i18n="ADA_Download in app store">
+              </a>
+              <a class="app-download" data-href="{{ __CUPSHE__.footer.googlePlay }}" onclick="footer_ops.navLevelClick('APPS::Google Play');footer_ops.footerAppClick()">
+                <img
+                  data-lazy-src="{{ __CUPSHE__.footer.iconStore.googlePlay }}"
+                  width="130"
+                  height="36"
+                  role="button"
+                  tabindex="0"
+                  alt="ADA_Get it on google play"
+                  alt-ada-i18n="ADA_Get it on google play">
+              </a>
+            </div>
+          {% else %}
+            <div class="flex l:flex-col flex-row">
+              <a class="app-download" data-href="{{ __CUPSHE__.footer.googlePlay }}" onclick="footer_ops.navLevelClick('APPS::Google Play');footer_ops.footerAppClick()">
+                <i
+                  class="shopify-icon shopify-icon-icon-a-APPStore mr-16px mb-12px"
+                  staticclass=""
+                  style="cursor: pointer">
+                  {% include './downloadIcon.liquid' iconName: 'google' %}
+                </i>
+              </a>
+
+              <a class="app-download" data-href="{{ __CUPSHE__.footer.appStore }}" onclick="footer_ops.navLevelClick('APPS::APP Store');footer_ops.footerAppClick()">
+                <i
+                  class="shopify-icon shopify-icon-icon-a-GooglePlay mr-16px mb-12px"
+                  staticclass=""
+                  style="cursor: pointer">
+                  {% include './downloadIcon.liquid' iconName: 'apple' %}
+                </i>
+              </a>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+      <div class="mt-4px mb-16px bg-f2 h-1px w-full" data-v-76cfdb94=""></div>
+    </div>
+    <div class="my-16px bg-f2 h-1px w-full hidden" data-v-76cfdb94=""></div>
+    {%- include './iconBanner.liquid', config: __CUPSHE_COMMON__.footerConfig.icon -%}
+    <div id="iconBannerContainer" class="flex flex-col justify-between mt-0px flex-wrap flex-col-reverse" data-v-76cfdb94="">
+
+    </div>
+  </div>
+  {% assign footSeo = __CUPSHE_COMMON__.integratedConfigDTO.footerSeoText %}
+
+  {% assign style = '' %}
+
+  {% if footSeo == '' %}
+    {% if hasSeo %}
+      {% assign style = '' %}
+    {% else %}
+      {% assign style = 'display:none' %}
+    {% endif %}
+  {% endif %}
+  <div class="px-16px" style="{{style}}">
+    {%- include './descBanner.liquid', config: __CUPSHE_COMMON__.footerConfig.desc -%}
+    <div id="descBanner"></div>
+  </div>
+</footer>
+<style>
+  {% include './footer.css' %}
+</style>
+<script>
+  // window.$cupshe_rep.footer_review_view()
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // 页面加载完成后直接处理所有app-download链接
+  const appDownloadLinks = document.querySelectorAll('a.app-download[data-href]');
+  
+  // 获取distinct_id
+  const distinctId = localStorage.getItem('_cps_uid_');
+  
+  // 获取theme_type
+  let themeType = "";
+  try {
+    const siteData = localStorage.getItem("__CUPSHE_SITE__");
+    if (siteData) {
+      const siteObj = JSON.parse(siteData);
+      themeType = siteObj.themeType || "";
+    }
+  } catch (error) {
+    console.warn("Failed to parse __CUPSHE_SITE__ from localStorage:", error);
+  }
+  
+  // 获取当前页面信息
+  let currentHostname = window.location.hostname;
+  
+  // 处理移动端hostname：去掉m-前缀，将m.替换为www.
+  if (currentHostname.startsWith('m-')) {
+    currentHostname = currentHostname.replace(/^m-/, '');
+  } else if (currentHostname.startsWith('m.')) {
+    currentHostname = currentHostname.replace(/^m\./, 'www.');
+  }
+  
+  const currentProtocol = window.location.protocol;
+  const currentUrl = new URL(window.location.href);
+  const currentUrlParams = new URLSearchParams(currentUrl.search);
+  
+  appDownloadLinks.forEach(function(link) {
+    // 获取data-href的值
+    const originalHref = link.getAttribute('data-href');
+    if (!originalHref) return;
+    
+    // 解析原始URL
+    const url = new URL(originalHref);
+    const originalParams = new URLSearchParams(url.search);
+    
+    // 创建deep_link_value的参数数组
+    let deepLinkParamsArray = [];
+    deepLinkParamsArray.push(`sence_type=4`);
+    // 添加distinct_id
+    if (distinctId) {
+      deepLinkParamsArray.push(`distinct_id=${distinctId}`);
+    }
+    
+    // 添加原始链接中的所有参数
+    originalParams.forEach((value, key) => {
+      // 跳过我们即将添加的参数，避免重复
+      if (key !== 'distinct_id' && key !== 'deep_link_value') {
+        deepLinkParamsArray.push(`${key}=${value}`);
+      }
+    });
+    
+    // 添加theme_type参数（如果存在）
+    if (themeType) {
+      deepLinkParamsArray.push(`theme_type=${themeType}`);
+    }
+    
+    // 添加当前页面的sence_type参数（如果存在）
+    if (currentUrlParams.get('sence_type')) {
+      deepLinkParamsArray.push(`sence_type=${currentUrlParams.get('sence_type')}`);
+    }
+    
+    // 构建deep_link_value URL，使用*@@分隔参数
+    const deepLinkParamsString = deepLinkParamsArray.join('*@@');
+    const deepLinkValue = `${currentProtocol}//${currentHostname}/${deepLinkParamsString ? '?' + deepLinkParamsString : ''}`;
+    
+    // 手动构建最终URL参数
+    let finalParams = [];
+    
+    // 添加原始参数
+    originalParams.forEach((value, key) => {
+      finalParams.push(`${key}=${encodeURIComponent(value)}`);
+    });
+    
+    // 添加distinct_id
+    if (distinctId) {
+      finalParams.push(`distinct_id=${encodeURIComponent(distinctId)}`);
+    }
+    
+    // 添加deep_link_value（保持URL结构，只编码必要的字符）
+    // 对deep_link_value进行最小化编码：只编码空格和特殊字符，保持URL结构和*@@分隔符
+    const encodedDeepLinkValue = deepLinkValue
+      .replace(/ /g, '%20')  // 编码空格
+      .replace(/\+/g, '%2B'); // 编码加号
+    finalParams.push(`deep_link_value=${encodedDeepLinkValue}`);
+    
+    // 构建最终URL
+    const finalUrl = `${url.protocol}//${url.host}${url.pathname}${finalParams.length ? '?' + finalParams.join('&') : ''}`;
+    
+    // 直接设置href属性
+    link.href = finalUrl;
+    
+    // 设置target="_blank"确保在新窗口打开
+    link.target = '_blank';
+  });
+});
+</script>
+<style>
+#footerSubscribeDescription a {
+  text-decoration: underline;
+}
+  /* 新版邮箱订阅 start */
+.footer-sub-mail-v2 {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: flex-start;
+}
+.footer-sub-mail-v2-input {
+  border: 1px solid #D8D8D8;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  background-color: #ffffff;
+  border-radius: 4px 0px 0px 4px;
+  width: 65%;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+/* 输入框获取焦点时的样式 */
+.footer-sub-mail-v2-input:focus-within {
+  border-color: #1f1f1f;
+  border-right: none;
+}
+
+/* 输入框校验错误时的样式 */
+.footer-sub-mail-v2-input.error {
+  border-color: #ff0000 !important;
+  border-right: none;
+}
+
+.footer-sub-mail-v2-input.error:focus-within {
+  border-color: #ff0000 !important;
+  border-right: none;
+}
+.footer-sub-mail-v2-input input {
+  font-size: 14px;
+  line-height: 18px;
+  width: 100%;
+  border: none;
+  background-color: none;
+  outline: none;
+  /* placeholder文本溢出省略号 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 标签样式 - 显示在左上角 */
+.footer-sub-input-label {
+  position: absolute;
+  left: 16px;
+  top: -9px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #666;
+  pointer-events: none;
+  padding: 0 4px;
+  z-index: 1;
+  background: linear-gradient(to bottom, #fafafa 50%, #ffffff 50%);
+  /* 文本溢出省略号 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 40px); /* 留出左右边距 */
+  /* 淡入淡出效果 */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* 显示状态 */
+.footer-sub-input-label.show {
+  opacity: 1;
+}
+
+
+.footer-sub-mail-v2-button {
+  max-width: 150px;
+  flex-shrink: 0;
+  margin: 0;
+  line-height: 44px;
+  height: 44px;
+  background: #000000;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-family: Muli-Bold;
+  font-size: 14px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: -1px;
+  -webkit-tap-highlight-color: transparent;
+  padding-left: 16px;
+  padding-right: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: relative;
+}
+
+.footer-sub-mail-v2-button[disabled] {
+  color: transparent;
+  text-shadow: none;
+  cursor: not-allowed;
+}
+
+.footer-sub-mail-v2-button[disabled]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 16px;
+  height: 16px;
+  border: 3px solid #ccc;
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 1.0s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* 邮箱下拉样式 start */
+.footer-sub-mail-v2-dropdown {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #D8D8D8;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 4px;
+  max-height: 198px;
+  overflow-y: auto;
+}
+
+/* 自定义滚动条样式 */
+.footer-sub-mail-v2-dropdown::-webkit-scrollbar {
+  width: 6px !important;
+  display: block !important;
+}
+
+.footer-sub-mail-v2-dropdown::-webkit-scrollbar-track {
+  border-radius: 4px !important;
+  margin: 2px 0 !important;
+}
+
+.footer-sub-mail-v2-dropdown::-webkit-scrollbar-thumb {
+  background: #b5b5b5 !important;
+  border-radius: 4px !important;
+  border: 1px solid #b5b5b5 !important;
+}
+
+.footer-sub-mail-v2-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #b5b5b5 !important;
+}
+
+.footer-sub-mail-v2-dropdown::-webkit-scrollbar-corner {
+  background: #b5b5b5 !important;
+}
+
+.footer-sub-mail-v2-dropdown-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-sub-mail-v2-dropdown-item {
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 18px;
+  color: #1f1f1f;
+  font-family: Muli-Light;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.footer-sub-mail-v2-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.footer-sub-mail-v2-dropdown-item:hover,
+.footer-sub-mail-v2-dropdown-item.active {
+  background-color: #f2f2f2;
+  border-radius: 4px;
+}
+
+.footer-sub-mail-v2-dropdown-item.active {
+  background-color: #e6f3ff;
+}
+.footer-sub-success {
+    color: #008060;
+    background: #ECF6F1;
+    padding: 8px 12px;
+    margin-top: 20px;
+    font-size: 12px;
+    font-family: Muli-Light, Muli;
+    line-height: 18px;
+    border-radius: 2px;
+  }
+  .footer-sub-success p {
+    margin: 0;
+  }
+  .footer-sub-error {
+    font-size: 12px;
+    font-family: Muli-Light, Muli;
+    font-weight: 300;
+    color: #fa5050;
+    line-height: 18px;
+    margin: 0;
+  }
+/* 邮箱下拉样式 end */
+
+/* 新版邮箱订阅 end */
+</style>
+
+<style>
+  /* 新版SMS订阅 start */
+.footer-sub-sms-v2 {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: flex-start;
+  margin-top: 16px;
+}
+.footer-sub-sms-v2-input {
+  border: 1px solid #D8D8D8;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  background-color: #ffffff;
+  border-radius: 4px 0px 0px 4px;
+  width: 100%;
+  position: relative;
+  transition: border-color 0.3s ease;
+  border-right: none;
+  flex:1;
+}
+
+/* 输入框获取焦点时的样式 */
+.footer-sub-sms-v2-input:focus-within {
+  border-color: #1f1f1f;
+  border-right: none;
+}
+
+/* 输入框校验错误时的样式 */
+.footer-sub-sms-v2-input.error {
+  border-color: #ff0000 !important;
+  border-right: none;
+}
+
+.footer-sub-sms-v2-input.error:focus-within {
+  border-color: #ff0000 !important;
+  border-right: none;
+}
+.footer-sub-sms-v2-input input {
+  font-size: 14px;
+  line-height: 18px;
+  width: 100%;
+  border: none;
+  background-color: none;
+  outline: none;
+  /* placeholder文本溢出省略号 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 标签样式 - 显示在左上角 */
+.footer-sub-sms-input-label {
+  position: absolute;
+  left: 16px;
+  top: -9px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #666;
+  pointer-events: none;
+  padding: 0 4px;
+  z-index: 1;
+  background: linear-gradient(to bottom, #fafafa 50%, #ffffff 50%);
+  /* 文本溢出省略号 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 40px); /* 留出左右边距 */
+  /* 淡入淡出效果 */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* 显示状态 */
+.footer-sub-sms-input-label.show {
+  opacity: 1;
+}
+
+
+.footer-sub-sms-v2-button {
+  max-width: 150px;
+  flex-shrink: 0;
+  margin: 0;
+  line-height: 44px;
+  height: 44px;
+  background: #000000;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-family: Muli-Bold;
+  font-size: 14px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: -1px;
+  -webkit-tap-highlight-color: transparent;
+  padding-left: 16px;
+  padding-right: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: relative;
+}
+
+.footer-sub-sms-v2-button[disabled] {
+  color: transparent;
+  text-shadow: none;
+  cursor: not-allowed;
+}
+
+.footer-sub-sms-v2-button[disabled]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 16px;
+  height: 16px;
+  border: 3px solid #ccc;
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 1.0s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+.footer-sub-sms-v2-dropdown-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-sub-sms-v2-dropdown-item {
+  display: flex;
+  padding: 13px 0px 13px 16px;
+  font-size: 14px;
+  line-height: 18px;
+  color: #1f1f1f;
+  font-family: Muli-Light;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  justify-content: space-between;
+}
+
+.footer-sub-sms-v2-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.footer-sub-sms-v2-dropdown-item.active {
+  font-family: Muli-Bold;
+}
+
+.footer-sub-sms-error {
+    font-size: 12px;
+    font-family: Muli-Light, Muli;
+    font-weight: 300;
+    color: #fa5050;
+    line-height: 18px;
+    margin: 0;
+  }
+
+  .footer-sub-sms-success {
+    color: #008060;
+    background: #ECF6F1;
+    padding: 8px 12px;
+    margin-top: 20px;
+    font-size: 12px;
+    font-family: Muli-Light, Muli;
+    line-height: 18px;
+    border-radius: 2px;
+  }
+  .footer-sub-sms-success p {
+    margin: 0;
+  }
+/* SMS下拉样式 end */
+.footer-sub-sms-areacode {
+  display: flex;
+  align-items: center;
+  color: #999;
+  font-size: 14px;
+  line-height: 18px;
+  font-family: Muli-Light;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.footer-sub-sms-areacode p {
+  margin: 0px;
+  margin-right: 2px;
+}
+
+/* 箭头旋转动画 */
+.footer-sub-sms-areacode-arrow {
+  transition: transform 0.3s ease;
+  transform-origin: center;
+}
+
+.footer-sub-sms-areacode-arrow.rotated {
+  transform: rotate(180deg);
+}
+
+
+@media (max-width: 768px) {
+  .footer-sub-sms-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  .footer-sub-sms-popup.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .footer-sub-sms-popup-mask {
+    position: fixed;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.50);
+    top: 0;
+    bottom: 0;
+    z-index: 200;
+    left: 0;
+    right: 0;
+  }
+  
+  .footer-sub-sms-popup-content {
+    position: absolute;
+    bottom: 0;
+    background-color: #ffffff;
+    height: 96%;
+    width: 100%;
+    border-radius: 12px 12px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(100%);
+    transition: transform 0.3s ease-out;
+    z-index: 200;
+  }
+  
+  .footer-sub-sms-popup.show .footer-sub-sms-popup-content {
+    transform: translateY(0);
+  }
+  
+  .footer-sub-sms-popup-header {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    min-height: 55px;
+    flex-shrink: 0;
+    border-radius: 12px 12px 0px 0px;
+  }
+  
+  .footer-sub-sms-popup-title {
+    text-align: center;
+    font-size: 16px;
+    font-family: Muli-Bold;
+    color: #1f1f1f;
+    flex: 1;
+  }
+  
+  .footer-sub-sms-popup-close {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #666;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+  }
+  
+  
+  .footer-sub-sms-popup-body {
+    display: flex;
+    flex: 1;
+    overflow-y: auto;
+    padding: 0;
+    -webkit-overflow-scrolling: touch;
+    justify-content: space-between;
+  }
+  .footer-sub-sms-sort-index-list {
+    margin-bottom: 0px;
+  }
+  .footer-sub-sms-sort-index {
+    position: relative;
+  }
+  .footer-sub-sms-sort-index ul {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-46%);
+  }
+  .footer-sub-sms-sort-index ul li {
+    margin: 4px 8px 0px 12px;
+    width: 12px;
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    font-family: Muli-Light;
+    line-height: normal;
+  }
+  
+  .footer-sub-sms-dropdown-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .footer-sub-sms-firstletter {
+    display: inline-block;
+    width: 34px;
+    text-align: left;
+    font-size: 14px;
+    line-height: normal;
+    color: #999;
+    font-family: Muli-Light;
+  }
+  .footer-sub-sms-sort-index-item.active {
+    color: #333;
+    font-family: Muli-SemiBold;
+  }
+  .footer-sub-sms-v2-dropdown-item.active .footer-sub-sms-tick {
+    display: block;
+  }
+  .footer-sub-sms-tick {
+    margin-right: 12px;
+    display: none;
+  }
+}
+
+/* 新版SMS订阅 end */
+.footer-sub-loading {
+  display: block;
+  width: 100%;
+  height: 20px;
+  border-radius: 4px;
+  background: #f2f2f2;
+}
+</style>
+
+<!-- 引用邮箱订阅功能模块 -->
+<script src="/js/emailSubscription.js"></script>
+<script src="/js/smsSubscriptionM.js"></script>
+<script>
+
+
+

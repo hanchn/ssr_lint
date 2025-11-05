@@ -1,0 +1,30 @@
+# 开发文件
+test/
+tests/
+*.test.js
+*.spec.js
+
+# 文档和配置
+.gitignore
+.eslintrc*
+.prettierrc*
+tsconfig.json
+
+# 临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 示例文件（保留views作为测试用例）
+# views/
